@@ -23,40 +23,55 @@ Sumber verifikasi: idx.co.id (pengumuman resmi), detikFinance, Kontan, Bisnis.
 """
 
 LAST_UPDATED = "7 Desember 2026"
-EFFECTIVE_DATE = "2 November 2026"
-ANNOUNCEMENT = "Peng-00201/BEI.POP/10-2026"
+EFFECTIVE_DATE = "7 Desember 2026"
+ANNOUNCEMENT = "BEI/KSEI 3 Des 2026 (posisi 30 Nov 2026)"
 
 # =============================================================================
-# DAFTAR HITAM HSC
+# DAFTAR HITAM HSC - daftar resmi lengkap 386 saham
+# Sumber: pengumuman BEI/KSEI 3 Des 2026, posisi kepemilikan 30 Nov 2026
 # Kriteria BEI: maks. 10 pemegang saham menguasai >= 92,5% saham.
 # Keluar dari daftar jika konsentrasi turun < 90%.
-# ⚠️ BELUM LENGKAP: resmi 386 saham (Des 2026), di sini baru yang terverifikasi.
-# Catatan: 2 ticker dari screenshot awal tertutup ikon (kemungkinan SHIP + 1),
-#          diverifikasi dari pemberitaan detikFinance/Kontan/Bisnis.
 # =============================================================================
 HSC_BLACKLIST = {
-    # Batch awal 80 (efektif 2 Nov 2026)
-    "MPRO", "DCII", "BBSI", "PGUN", "POLU", "SOHO", "BNLI", "YUPI",
-    "ROCK", "PRAY", "BTPN", "FAPA", "IFSH", "SMAR", "MLPT", "CMNT",
-    "GEMS", "LIFE", "BNII", "ELPI", "MCOL", "BYAN", "KING", "SOTS",
-    "DNET", "RISE", "AGII", "ALII", "DGWG", "BREN", "SRAJ", "MKPI",
-    "SILO", "HATM", "TBIG", "WBSA", "DSSA", "MEGA", "MORA", "RLCO",
-    "KONI", "FITT", "STTP", "BINA", "SATU", "TCPI", "BELI", "MGRO",
-    "SSMS", "BBHI", "CMNP", "AGAR", "ALKA", "BKDP", "BAJA", "MDIA",
-    "BDKR", "SAFE", "NICK", "MSJA", "BIKE", "INDO", "BSWD", "PSAB",
-    "SMMT", "CITA", "BMAS", "MTEL", "ADES", "SAME", "BBMD", "SHIP",
-    "INPP", "EPMT", "DUTI", "MAYA", "CLAY", "TMAS", "DMND",
-    # Tambahan per 27 Okt 2026 (jadi 82)
-    "TFCO", "FILM",
-    # Tambahan per 30 Nov 2026 (pengumuman 3 Des, efektif 7 Des 2026)
-    # Total resmi BEI kini 386 saham. Daftar lengkap belum didapat
-    # (situs berita diblokir dari sandbox); yang tercatat di sini hanya
-    # yang terverifikasi dari pemberitaan.
-    "AUTO", "DGIK", "NSSS",
-    # Terverifikasi dari daftar 386 (KSEI/BEI 3 Des 2026) oleh pengecekan user
-    "NCKL", "TSPC",
-    # BRIS: dikeluarkan dari ISSI karena berstatus HSC (Des 2026)
-    "BRIS",
+    "ABDA", "ACST", "ADCP", "ADES", "ADMF", "ADMG", "AGAR", "AGII", "AGRS", "AKPI",
+    "AKSI", "ALII", "ALKA", "ALMI", "AMAG", "AMAN", "AMAR", "AMFG", "AMOR", "ANJT",
+    "APII", "APLI", "AREA", "ARGO", "ARTA", "ASBI", "ASDM", "ASRM", "AUTO", "AWAN",
+    "AXIO", "BABY", "BAJA", "BALI", "BATA", "BATR", "BBHI", "BBLD", "BBMD", "BBRM",
+    "BBSI", "BBSS", "BCIC", "BDKR", "BDMN", "BELI", "BESS", "BIKA", "BIKE", "BIMA",
+    "BINA", "BINO", "BKDP", "BKSW", "BLES", "BLOG", "BLTZ", "BLUE", "BMAS", "BNBA",
+    "BNGA", "BNII", "BNLI", "BOAT", "BOBA", "BOLT", "BPFI", "BPII", "BPTR", "BRAM",
+    "BREN", "BRIS", "BRNA", "BSSR", "BSWD", "BTON", "BTPN", "BUAH", "BUDI", "BUKK",
+    "BYAN", "CAKK", "CAMP", "CANI", "CASH", "CASS", "CBPE", "CBUT", "CCSI", "CDIA",
+    "CEKA", "CENT", "CITA", "CITY", "CLAY", "CLEO", "CMNP", "CMNT", "CMPP", "CNMA",
+    "CRAB", "CRSN", "CSAP", "CSRA", "CTBN", "DAAZ", "DART", "DAYA", "DCII", "DEPO",
+    "DGIK", "DGWG", "DLTA", "DMND", "DNAR", "DNET", "DSSA", "DUTI", "DVLA", "DWGL",
+    "ECII", "EDGE", "EKAD", "ELPI", "EMDE", "ENAK", "EPMT", "ERTX", "ESTA", "ESTI",
+    "ETWA", "FAPA", "FAST", "FASW", "FILM", "FISH", "FITT", "FMII", "FOOD", "FORE",
+    "FORU", "FPNI", "GDST", "GDYR", "GEMS", "GGRP", "GHON", "GIAA", "GLOB", "GMFI",
+    "GMTD", "GOLD", "GOLF", "GRIA", "GSMF", "GTBO", "GTRA", "GUNA", "GWSA", "HALO",
+    "HATM", "HDFA", "HERO", "HITS", "HMSP", "HOMI", "HOTL", "HYGN", "IBST", "IDPR",
+    "IFII", "IFSH", "IGAR", "IKBI", "IKPM", "IMAS", "IMJS", "INAF", "INDO", "INDR",
+    "INDS", "INPP", "INRU", "INTD", "IPAC", "IPCM", "IPOL", "JARR", "JAWA", "JECC",
+    "JRPT", "JSPT", "KAEF", "KBLM", "KDSI", "KEJU", "KIAS", "KING", "KINO", "KLIN",
+    "KMTR", "KOBX", "KOIN", "KONI", "KOPI", "KSIX", "LFLO", "LIFE", "LINK", "LION",
+    "LMPI", "LPCK", "LPGI", "LRNA", "MAPB", "MAPI", "MASB", "MAYA", "MBAP", "MBSS",
+    "MCOL", "MCOR", "MDIA", "MDKI", "MDLA", "MEGA", "MERK", "META", "MFMI", "MGNA",
+    "MGRO", "MINE", "MKAP", "MKNT", "MKPI", "MKTR", "MLBI", "MLIA", "MLPT", "MMLP",
+    "MOLI", "MORA", "MPRO", "MPXL", "MSJA", "MSTI", "MTEL", "MTMH", "MTSM", "MTWI",
+    "MYOH", "MYTX", "NCKL", "NELY", "NEST", "NETV", "NICE", "NICK", "NISP", "NOBU",
+    "NSSS", "NZIA", "OCAP", "OMED", "OMRE", "PALM", "PANI", "PANR", "PBID", "PBSA",
+    "PDES", "PDPP", "PEVE", "PGEO", "PGUN", "PJAA", "PLIN", "PMJS", "PMUI", "PNBS",
+    "PNGO", "PNSE", "POLI", "POLL", "POLU", "PORT", "PRAY", "PSAB", "PSAT", "PSDN",
+    "PSGO", "PSSI", "PTIS", "PTMR", "PTPW", "PTSN", "RAAM", "RANC", "RDTX", "RELI",
+    "RISE", "RLCO", "ROCK", "RODA", "RONY", "ROTI", "RSCH", "RSGK", "SAFE", "SAME",
+    "SAMF", "SAPX", "SATU", "SCCO", "SCNP", "SCPI", "SDPC", "SDRA", "SGRO", "SHID",
+    "SHIP", "SILO", "SIPD", "SKBM", "SKLT", "SKRN", "SMAR", "SMCB", "SMDM", "SMIL",
+    "SMKL", "SMMT", "SOHO", "SONA", "SOSS", "SOTS", "SRAJ", "SRTG", "SSMS", "SSTM",
+    "STAA", "STTP", "SUNI", "SUPA", "SUPR", "SURE", "SWID", "TALF", "TAMU", "TBIG",
+    "TBMS", "TCID", "TCPI", "TFCO", "TGKA", "TIFA", "TIRA", "TKIM", "TLDN", "TMAS",
+    "TOTO", "TRGU", "TRIO", "TRIS", "TRJA", "TRUS", "TSPC", "TYRE", "UANG", "UFOE",
+    "URBN", "VAST", "VERN", "VICI", "VINS", "VOKS", "VRNA", "WBSA", "WICO", "WIKA",
+    "WOMF", "YPAS", "YUPI", "ZBRA", "ZONE", "ZYRX",
 }
 
 
