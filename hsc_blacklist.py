@@ -22,12 +22,15 @@ CARA UPDATE:
 Sumber verifikasi: idx.co.id (pengumuman resmi), detikFinance, Kontan, Bisnis.
 """
 
-LAST_UPDATED = "27 Oktober 2026"
+LAST_UPDATED = "7 Desember 2026"
 EFFECTIVE_DATE = "2 November 2026"
 ANNOUNCEMENT = "Peng-00201/BEI.POP/10-2026"
 
 # =============================================================================
-# DAFTAR HITAM HSC (per 27 Okt 2026 - total 82 emiten)
+# DAFTAR HITAM HSC
+# Kriteria BEI: maks. 10 pemegang saham menguasai >= 92,5% saham.
+# Keluar dari daftar jika konsentrasi turun < 90%.
+# ⚠️ BELUM LENGKAP: resmi 386 saham (Des 2026), di sini baru yang terverifikasi.
 # Catatan: 2 ticker dari screenshot awal tertutup ikon (kemungkinan SHIP + 1),
 #          diverifikasi dari pemberitaan detikFinance/Kontan/Bisnis.
 # =============================================================================
@@ -45,6 +48,13 @@ HSC_BLACKLIST = {
     "INPP", "EPMT", "DUTI", "MAYA", "CLAY", "TMAS", "DMND",
     # Tambahan per 27 Okt 2026 (jadi 82)
     "TFCO", "FILM",
+    # Tambahan per 30 Nov 2026 (pengumuman 3 Des, efektif 7 Des 2026)
+    # Total resmi BEI kini 386 saham. Daftar lengkap belum didapat
+    # (situs berita diblokir dari sandbox); yang tercatat di sini hanya
+    # yang terverifikasi dari pemberitaan.
+    "AUTO", "DGIK", "NSSS",
+    # BRIS: dikeluarkan dari ISSI karena berstatus HSC (Des 2026)
+    "BRIS",
 }
 
 
