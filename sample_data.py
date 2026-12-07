@@ -37,7 +37,7 @@ SAMPLE_STOCK_DATA = [
         'sector': 'Financial Services',
         'industry': 'Banks',
         'is_bank': True,  # FLAG untuk identifikasi bank
-        'current_price': 5025,  # Update 23 Okt 2026: -17.3% dari 6075 (Yahoo, koreksi pasar)
+        'current_price': 6100,  # Update 4 Des 2026: +21.4% dari 5025 (Kontan/JournalArta)
         'price_change_3y': 6.2,  # 3 TAHUN: dari ~6800 ke 7225
         'price_change_1y': -25.1,  # 1 TAHUN: TURUN dari 9650 - DOWNTREND!
         # METRIK KHUSUS BANK (bukan D/E!)
@@ -71,7 +71,7 @@ SAMPLE_STOCK_DATA = [
         'sector': 'Financial Services',
         'industry': 'Banks',
         'is_bank': True,
-        'current_price': 2900,  # Update 23 Okt 2026: -6.5% dari 3100 (Fortune/Google)
+        'current_price': 3100,  # Update 4 Des 2026: +6.9% dari 2900 (JournalArta)
         'price_change_3y': -14.6,  # 3 TAHUN: masih TURUN
         'price_change_1y': -6.0,  # 1 TAHUN: membaik dari -32% (52w: 3290-4450)
         # METRIK KHUSUS BANK
@@ -105,7 +105,7 @@ SAMPLE_STOCK_DATA = [
         'sector': 'Financial Services',
         'industry': 'Banks',
         'is_bank': True,
-        'current_price': 3900,  # Update 23 Okt 2026: -2.0% dari 3980 (Yahoo)
+        'current_price': 4000,  # Update 4 Des 2026: +2.6% dari 3900 (JournalArta)
         'price_change_3y': 35.0,  # 3 TAHUN: dari ~3980 ke 5375 - membaik
         'price_change_1y': -7.3,  # 1 TAHUN: membaik dari -17.1% (recovery!)
         # METRIK KHUSUS BANK
@@ -326,7 +326,7 @@ SAMPLE_STOCK_DATA = [
         'name': 'Adaro Energy Indonesia',
         'sector': 'Energy',
         'industry': 'Thermal Coal',
-        'current_price': 2440,  # Update 15 Okt 2026: -15.0% dari 2870 (Investing, sesi I)
+        'current_price': 2600,  # Update 4 Des 2026: +6.6% dari 2440 (JournalArta)
         'price_change_3y': 145.2,
         'price_change_1y': -18.5,
         'debt_to_equity': 0.35,
@@ -379,7 +379,7 @@ SAMPLE_STOCK_DATA = [
         'name': 'Aneka Tambang Tbk',
         'sector': 'Basic Materials',
         'industry': 'Other Industrial Metals',
-        'current_price': 2860,  # Update 23 Okt 2026: -4.3% dari 2990 (Yahoo)
+        'current_price': 2770,  # Update 4 Des 2026: -3.1% dari 2860 (Chamid)
         'price_change_3y': 270.7,  # 3 TAHUN: dari ~998 ke 3700
         'price_change_1y': 166.2,  # 1 TAHUN: dari ~1390 ke 3700 - masih UP
         'debt_to_equity': 0.42,
@@ -843,7 +843,7 @@ SAMPLE_STOCK_DATA = [
         'name': 'Timah Tbk',
         'sector': 'Basic Materials',
         'industry': 'Tin Mining',
-        'current_price': 4170,  # Update 15 Okt 2026: -5.7% dari 4420 (Berita Moneter)
+        'current_price': 3240,  # Update 4 Des 2026: -22.3% dari 4170 (Chamid)
         'price_change_3y': 359.4,  # 3 TAHUN: dari ~825 ke 3790
         'price_change_1y': 247.7,  # 1 TAHUN: dari ~1090 ke 3790 - UPTREND!
         'debt_to_equity': 0.007,  # 0.72% - SANGAT RENDAH
@@ -963,7 +963,7 @@ SAMPLE_STOCK_DATA = [
         'name': 'Bukit Asam Tbk',
         'sector': 'Energy',
         'industry': 'Coal Mining',
-        'current_price': 3040,  # Update 30 Okt 2026 (close): -2.9% dari 3130 (IR PTBA)
+        'current_price': 3160,  # Update 4 Des 2026: +3.9% dari 3040 (JournalArta)
         'price_change_3y': 34.1,  # 3 TAHUN: estimasi
         'price_change_1y': 14.9,  # 1 TAHUN: koreksi
         'debt_to_equity': 0.20,  # 20% - RENDAH
@@ -1373,7 +1373,7 @@ SAMPLE_STOCK_DATA = [
         'name': 'Trimegah Bangun Persada Tbk',
         'sector': 'Basic Materials',
         'industry': 'Other Industrial Metals',
-        'current_price': 825,  # Update 14 Okt 2026: -4.1% dari 860 (nikel masih lemah)
+        'current_price': 710,  # Update 4 Des 2026: -13.9% dari 825 (Chamid)
         'price_change_3y': 50.0,
         'price_change_1y': 10.0,
         'debt_to_equity': 0.25,  # Low
