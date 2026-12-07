@@ -53,6 +53,8 @@ HSC_BLACKLIST = {
     # (situs berita diblokir dari sandbox); yang tercatat di sini hanya
     # yang terverifikasi dari pemberitaan.
     "AUTO", "DGIK", "NSSS",
+    # Terverifikasi dari daftar 386 (KSEI/BEI 3 Des 2026) oleh pengecekan user
+    "NCKL", "TSPC",
     # BRIS: dikeluarkan dari ISSI karena berstatus HSC (Des 2026)
     "BRIS",
 }
